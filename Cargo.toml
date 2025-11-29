@@ -1,5 +1,6 @@
 [package]
 name = "rnix-json"
+description = "nix ASTs in JSON"
 version = "0.1.0"
 edition = "2021"
 
